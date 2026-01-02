@@ -28,7 +28,8 @@ http_archive(
         "https://ftp.gnu.org/gnu/gawk/gawk-5.3.1.tar.xz",
     ],
     patches = [
-        "//patches:bazel.patch",
+        "//patches:0001-bazel.patch",
+        "//patches:0002-add-builtin-stat-function.patch",
     ],
     patch_args = [
         "-p1"
